@@ -2,7 +2,6 @@ module PureScript.Backend.Chez.Syntax where
 
 import Prelude
 
-import Data.Argonaut as Json
 import Data.Array (foldr)
 import Data.Array as Array
 import Data.Array.NonEmpty (NonEmptyArray)
@@ -27,7 +26,7 @@ type LibraryName =
   , version :: Array LibraryVersion
   }
 
-newtype LibraryVersion = LibraryVersion Prim.Int
+newtype LibraryVersion = LibraryVersion Int
 
 derive instance Newtype LibraryVersion _
 
@@ -61,7 +60,7 @@ data ChezImport
 data ChezImportLevel
   = ImportLevelRun
   | ImportLevelExpand
-  | ImportLevelMeta Prim.Int
+  | ImportLevelMeta Int
 
 data ChezImportSet
   = ImportLibrary LibraryReference

@@ -35,7 +35,7 @@ printList = printWrap (D.text "(") (D.text ")")
 printBrackets :: Doc Void -> Doc Void
 printBrackets = printWrap (D.text "[") (D.text "]")
 
-printNamedList :: Prim.String -> Doc Void -> Doc Void
+printNamedList :: String -> Doc Void -> Doc Void
 printNamedList name body
   | D.isEmpty body =
       printList $ D.text name
@@ -52,7 +52,7 @@ printIndentedList ident body
         , D.indent body <> D.text ")"
         ]
 
-linesSeparated :: Prim.Array (Doc Void) -> Doc Void
+linesSeparated :: Array (Doc Void) -> Doc Void
 linesSeparated = Array.intercalate twoLineBreaks
   where
   twoLineBreaks = D.break <> D.break
@@ -300,11 +300,11 @@ jsonToChezString str = unicodeReplace str
     _ -> unsafeCrashWith "Error matching at unicodeReplaceMatch in jsonToChezString"
 
 printRecordDefinition
-  :: Prim.String
-  -> Prim.String
-  -> Prim.String
-  -> Prim.String
-  -> Prim.Array Prim.String
+  :: String
+  -> String
+  -> String
+  -> String
+  -> Array String
   -> Doc Void
 printRecordDefinition ident name constructor predicate fields =
   printNamedIndentedList defineForm fieldsForm
@@ -315,7 +315,7 @@ printRecordDefinition ident name constructor predicate fields =
     , printList $ D.words $ map D.text [ name, constructor, predicate ]
     ]
 
-  fieldForm :: Prim.String -> Doc Void
+  fieldForm :: String -> Doc Void
   fieldForm field = printList $ D.words
     $ map D.text [ scmPrefixed "immutable", field, recordTypeAccessor ident field ]
 

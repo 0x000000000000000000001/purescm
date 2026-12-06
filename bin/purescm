@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+SOURCE="${BASH_SOURCE[0]}"
+while [[ -L "$SOURCE" ]]; do
+  DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
+  SOURCE="$(readlink "$SOURCE")"
+  if [[ "$SOURCE" != /* ]]; then SOURCE="$DIR/$SOURCE"; fi
+done
+DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
+
+if [[ "${PURESCM_JS:-0}" == "1" ]]; then
+  exec node --stack-size=4096 "$DIR/../index.dev.js" "$@"
+fi
+
+if [[ -x "$DIR/purescm-native" ]]; then
+  exec "$DIR/purescm-native" "$@"
+fi
+
+echo "[purescm] Native compiler not found; falling back to JS host. Run tools/build-native.sh to build it." >&2
+exec node --stack-size=4096 "$DIR/../index.dev.js" "$@"

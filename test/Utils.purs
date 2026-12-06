@@ -13,6 +13,7 @@ import Data.Array as Array
 import Data.Array.NonEmpty as NonEmptyArray
 import Data.Array.NonEmpty.Internal (NonEmptyArray(..))
 import Data.Either (Either(..))
+import Data.Foldable (for_)
 import Data.Maybe (Maybe(..))
 import Effect.Aff (Aff, effectCanceler, error, makeAff, message, throwError)
 import Effect.Class (liftEffect)
@@ -33,8 +34,8 @@ import PureScript.CST.Types as CSTT
 spawnFromParent :: String -> Array String -> Aff Unit
 spawnFromParent command args = do
   spawned <- execa command args identity
-  spawned.stdout.pipeToParentStdout
-  spawned.stderr.pipeToParentStderr
+  for_ spawned.stdout _.pipeToParentStdout
+  for_ spawned.stderr _.pipeToParentStderr
   result <- spawned.getResult
   unless (result.exitCode == Just 0) do
     liftEffect $ Process.exit' 1
@@ -42,7 +43,7 @@ spawnFromParent command args = do
 execWithStdin :: String -> Array String -> String -> Aff ExecaResult
 execWithStdin command args input = do
   spawned <- execa command args identity
-  spawned.stdin.writeUtf8End input
+  for_ spawned.stdin \s -> s.writeUtf8End input
   spawned.getResult
 
 mkdirp :: FilePath -> Aff Unit
@@ -77,7 +78,7 @@ loadModuleMain options = do
 
   spawned <- execa options.scheme arguments (_ { extendEnv = Just true })
   when options.hasMain do
-    spawned.stdin.writeUtf8End $ Array.fold
+    for_ spawned.stdin \s -> s.writeUtf8End $ Array.fold
       [ "(base-exception-handler (lambda (e) (display-condition e (console-error-port)) (newline (console-error-port)) (exit -1)))"
       , "(top-level-program (import (only (chezscheme) base-exception-handler exit lambda)"
       , "                           (" <> options.moduleName <> " lib)"
@@ -85,8 +86,8 @@ loadModuleMain options = do
       , "  (base-exception-handler (lambda (e) (print-stack-trace e) (exit -1)))"
       , "  (main))"
       ]
-  spawned.stdout.pipeToParentStdout
-  spawned.stderr.pipeToParentStderr
+  for_ spawned.stdout _.pipeToParentStdout
+  for_ spawned.stderr _.pipeToParentStderr
   spawned.getResult
 
 copyFile :: FilePath -> FilePath -> Aff Unit

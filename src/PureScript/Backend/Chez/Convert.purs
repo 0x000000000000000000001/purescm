@@ -2,7 +2,6 @@ module PureScript.Backend.Chez.Convert where
 
 import Prelude
 
-import Data.Argonaut as Json
 import Data.Array as Array
 import Data.Array.NonEmpty as NEA
 import Data.Array.NonEmpty as NonEmptyArray
@@ -10,6 +9,7 @@ import Data.Bifunctor (bimap)
 import Data.Char (toCharCode)
 import Data.Foldable (fold, foldMap)
 import Data.Int as Int
+import Data.Map as Map
 import Data.Maybe (Maybe(..))
 import Data.Monoid (power)
 import Data.Newtype (unwrap, wrap)
@@ -49,7 +49,7 @@ codegenModule { name, bindings, imports, foreign: foreign_ } =
     exports' = map ExportIdentifier
       $ Array.sort
       $ Array.concatMap definitionIdentifiers definitions
-          <> map coerce (Array.fromFoldable foreign_)
+          <> map coerce (Array.fromFoldable (Map.keys foreign_))
 
     pursImports :: Array ChezImport
     pursImports = Array.fromFoldable imports <#> \importedModule ->
@@ -61,7 +61,7 @@ codegenModule { name, bindings, imports, foreign: foreign_ } =
 
     foreignImport :: Array ChezImport
     foreignImport
-      | Set.isEmpty foreign_ = []
+      | Map.isEmpty foreign_ = []
       | otherwise =
           [ ImportSet $
               ImportLibrary
@@ -136,7 +136,11 @@ codegenTopLevelBindingGroup codegenEnv { bindings, recursive }
   | otherwise = Array.concatMap (codegenTopLevelBinding codegenEnv) bindings
 
 isLazyBinding :: Tuple Ident NeutralExpr -> Boolean
-isLazyBinding (Tuple _ expr) = case unwrap expr of
+isLazyBinding (Tuple ident expr) = case unwrap expr of
+  TypeApp e _ ->
+    isLazyBinding (Tuple ident e)
+  Typed _ e ->
+    isLazyBinding (Tuple ident e)
   Abs _ _ ->
     true
   UncurriedAbs _ _ ->
@@ -166,7 +170,7 @@ codegenTopLevelBinding
   -> Tuple Ident NeutralExpr
   -> Array ChezDefinition
 codegenTopLevelBinding codegenEnv (Tuple (Ident i) n) =
-  case unwrap n of
+  case unwrapNeutral n of
     CtorDef _ _ _ ss ->
       case NonEmptyArray.fromArray ss of
         Nothing ->
@@ -188,6 +192,12 @@ codegenTopLevelBinding codegenEnv (Tuple (Ident i) n) =
     _ ->
       [ Define i $ codegenExpr codegenEnv n ]
 
+unwrapNeutral :: NeutralExpr -> BackendSyntax NeutralExpr
+unwrapNeutral expr = case unwrap expr of
+  TypeApp e _ -> unwrapNeutral e
+  Typed _ e -> unwrapNeutral e
+  other -> other
+
 codegenExpr :: CodegenEnv -> NeutralExpr -> ChezExpr
 codegenExpr codegenEnv@{ currentModule, lazyTopLevelRefs } s = case unwrap s of
   Var (Qualified (Just (ModuleName "Data.List.Types")) (Ident "Cons")) ->
@@ -203,6 +213,10 @@ codegenExpr codegenEnv@{ currentModule, lazyTopLevelRefs } s = case unwrap s of
     codegenLiteral codegenEnv l
   App f p ->
     S.runCurriedFn (codegenExpr codegenEnv f) (codegenExpr codegenEnv <$> p)
+  TypeApp e _ ->
+    codegenExpr codegenEnv e
+  Typed _ e ->
+    codegenExpr codegenEnv e
   Abs a e -> do
     S.mkCurriedFn (uncurry toChezIdent <$> a) (codegenExpr codegenEnv e)
   UncurriedApp f p ->
@@ -359,7 +373,7 @@ codegenChain chainMode codegenEnv = collect []
 
   -- `expression` has type `Effect ..`, so we can confidently unthunk here
   codegenEffectBind :: NeutralExpr -> ChezExpr
-  codegenEffectBind expression = case unwrap expression of
+  codegenEffectBind expression = case unwrapNeutral expression of
     PrimEffect e' ->
       codegenPrimEffect codegenEnv e'
     UncurriedEffectApp f p ->
@@ -377,7 +391,7 @@ codegenChain chainMode codegenEnv = collect []
       Just bindings' -> S.Let recursive bindings' $ maybeUnthunk expression
 
   collect :: Array _ -> NeutralExpr -> ChezExpr
-  collect bindings expression = case unwrap expression of
+  collect bindings expression = case unwrapNeutral expression of
     Let i l v e' ->
       collect (Array.snoc bindings $ Tuple (toChezIdent i l) (codegenExpr codegenEnv v)) e'
     EffectPure e' | chainMode.effect ->
@@ -427,12 +441,14 @@ codegenPrimOp codegenEnv@{ currentModule } = case _ of
         OpSubtract -> S.Identifier $ scmPrefixed "fx-"
         OpMultiply -> S.Identifier $ scmPrefixed "fx*"
         OpDivide -> S.Identifier $ scmPrefixed "fx/"
+        OpMod -> S.Identifier $ scmPrefixed "fxmod"
 
       opFloNum = case _ of
         OpAdd -> S.Identifier $ scmPrefixed "fl+"
         OpSubtract -> S.Identifier $ scmPrefixed "fl-"
         OpMultiply -> S.Identifier $ scmPrefixed "fl*"
         OpDivide -> S.Identifier $ scmPrefixed "fl/"
+        OpMod -> unsafeCrashWith "OpNumberNum OpMod unsupported"
 
       makeComparison :: String -> BackendOperatorOrd -> ChezExpr
       makeComparison tyName = do

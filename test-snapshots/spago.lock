@@ -54,62 +54,10 @@
             "unfoldable",
             "unsafe-coerce",
             "validation"
-          ],
-          "build_plan": [
-            "arrays",
-            "assert",
-            "bifunctors",
-            "catenable-lists",
-            "console",
-            "const",
-            "contravariant",
-            "control",
-            "distributive",
-            "effect",
-            "either",
-            "enums",
-            "exceptions",
-            "exists",
-            "filterable",
-            "foldable-traversable",
-            "free",
-            "functions",
-            "functors",
-            "gen",
-            "identity",
-            "integers",
-            "invariant",
-            "lazy",
-            "lists",
-            "maybe",
-            "minibench",
-            "newtype",
-            "nonempty",
-            "numbers",
-            "ordered-collections",
-            "orders",
-            "parallel",
-            "partial",
-            "prelude",
-            "profunctor",
-            "record",
-            "refs",
-            "safe-coerce",
-            "semirings",
-            "st",
-            "strings",
-            "tailrec",
-            "transformers",
-            "tuples",
-            "type-equality",
-            "unfoldable",
-            "unsafe-coerce",
-            "validation"
           ]
         },
         "test": {
-          "dependencies": [],
-          "build_plan": []
+          "dependencies": []
         }
       }
     },
@@ -121,66 +69,66 @@
       "content": {
         "arrays": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "arrays"
         },
         "assert": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "assert"
         },
         "bifunctors": "6.0.0",
         "catenable-lists": "7.0.0",
         "console": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "console"
         },
         "const": "6.0.0",
         "contravariant": "6.0.0",
         "control": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "control"
         },
         "datetime": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "datetime"
         },
         "distributive": "6.0.0",
         "effect": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "effect"
         },
         "either": "6.1.0",
         "enums": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "enums"
         },
         "exceptions": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "exceptions"
         },
         "exists": "6.0.0",
         "filterable": "5.0.0",
         "foldable-traversable": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "foldable-traversable"
         },
         "foreign-object": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "foreign-object"
         },
         "free": "7.1.0",
         "functions": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "functions",
           "dependencies": [
             "prelude"
@@ -191,18 +139,18 @@
         "identity": "6.0.0",
         "integers": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "integers"
         },
         "invariant": "6.0.0",
         "json": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "json"
         },
         "lazy": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "lazy"
         },
         "lcg": "4.0.0",
@@ -213,14 +161,14 @@
         "maybe": "6.0.0",
         "minibench": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "minibench"
         },
         "newtype": "5.0.0",
         "nonempty": "7.0.0",
         "numbers": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "numbers"
         },
         "ordered-collections": "3.1.1",
@@ -228,46 +176,46 @@
         "parallel": "7.0.0",
         "partial": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "partial",
           "dependencies": []
         },
         "prelude": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "prelude"
         },
         "profunctor": "6.0.0",
         "quickcheck": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "quickcheck"
         },
         "random": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "random"
         },
         "record": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "record"
         },
         "refs": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "refs"
         },
         "safe-coerce": "2.0.0",
         "semirings": "7.0.0",
         "st": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "st"
         },
         "strings": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "strings"
         },
         "tailrec": "6.1.0",
@@ -277,12 +225,12 @@
         "typelevel-prelude": "7.0.0",
         "unfoldable": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "unfoldable"
         },
         "unsafe-coerce": {
           "git": "https://github.com/purescm/purescript-core.git",
-          "ref": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+          "ref": "b5474536977275bda9b1771e06e5f697e0a846d9",
           "subdir": "unsafe-coerce",
           "dependencies": []
         },
@@ -295,7 +243,7 @@
     "arrays": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "arrays",
       "dependencies": [
         "bifunctors",
@@ -317,7 +265,7 @@
     "assert": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "assert",
       "dependencies": [
         "console",
@@ -328,7 +276,7 @@
     "bifunctors": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-/gZwC9YhNxZNQpnHa5BIYerCGM2jeX9ukZiEvYxm5Nw=",
+      "integrity": "sha256-tXhmlMiyVy6mbUreVZQt/2EGEsPr0T1PjJi+YCG5J7E=",
       "dependencies": [
         "const",
         "either",
@@ -340,7 +288,7 @@
     "catenable-lists": {
       "type": "registry",
       "version": "7.0.0",
-      "integrity": "sha256-76vYENhwF4BWTBsjeLuErCH2jqVT4M3R1HX+4RwSftA=",
+      "integrity": "sha256-7+i/MHBLIRh604iCNT4ENWRWE/wuHIotER4kpdX9Ve0=",
       "dependencies": [
         "control",
         "foldable-traversable",
@@ -354,7 +302,7 @@
     "console": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "console",
       "dependencies": [
         "effect",
@@ -364,7 +312,7 @@
     "const": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-tNrxDW8D8H4jdHE2HiPzpLy08zkzJMmGHdRqt5BQuTc=",
+      "integrity": "sha256-S+m0lQsxnji0z1XRUmkn+3RFuWJ5CXWuIr1u3i8Bfoc=",
       "dependencies": [
         "invariant",
         "newtype",
@@ -374,7 +322,7 @@
     "contravariant": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-TP+ooAp3vvmdjfQsQJSichF5B4BPDHp3wAJoWchip6c=",
+      "integrity": "sha256-nuckEWqL80NaPmR/l9AUyrfycNh18XcvlZV9PAamwqc=",
       "dependencies": [
         "const",
         "either",
@@ -386,7 +334,7 @@
     "control": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "control",
       "dependencies": [
         "newtype",
@@ -396,7 +344,7 @@
     "distributive": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-HTDdmEnzigMl+02SJB88j+gAXDx9VKsbvR4MJGDPbOQ=",
+      "integrity": "sha256-netyJK4B32PDYHD0tF2AenKgo3urzbI770ycM0pArAo=",
       "dependencies": [
         "identity",
         "newtype",
@@ -408,7 +356,7 @@
     "effect": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "effect",
       "dependencies": [
         "prelude"
@@ -417,7 +365,7 @@
     "either": {
       "type": "registry",
       "version": "6.1.0",
-      "integrity": "sha256-6hgTPisnMWVwQivOu2PKYcH8uqjEOOqDyaDQVUchTpY=",
+      "integrity": "sha256-tBHx3PgtH4GZOApZCDkcM7szRTYJinrUrVGWazQCUUg=",
       "dependencies": [
         "control",
         "invariant",
@@ -428,7 +376,7 @@
     "enums": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "enums",
       "dependencies": [
         "control",
@@ -446,7 +394,7 @@
     "exceptions": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "exceptions",
       "dependencies": [
         "effect",
@@ -458,7 +406,7 @@
     "exists": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-A0JQHpTfo1dNOj9U5/Fd3xndlRSE0g2IQWOGor2yXn8=",
+      "integrity": "sha256-vtLbrWNaI+pzx/2fw2AQnCovoLtcosClIhjO26QKkh8=",
       "dependencies": [
         "unsafe-coerce"
       ]
@@ -466,20 +414,26 @@
     "filterable": {
       "type": "registry",
       "version": "5.0.0",
-      "integrity": "sha256-cCojJHRnTmpY1j1kegI4CFwghdQ2Fm/8dzM8IlC+lng=",
+      "integrity": "sha256-be7ci1Bzwud2waqoCtNGsTBZbt7fi+gCLvGddQQRJ3A=",
       "dependencies": [
         "arrays",
+        "control",
         "either",
         "foldable-traversable",
         "identity",
         "lists",
-        "ordered-collections"
+        "maybe",
+        "newtype",
+        "ordered-collections",
+        "prelude",
+        "st",
+        "tuples"
       ]
     },
     "foldable-traversable": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "foldable-traversable",
       "dependencies": [
         "bifunctors",
@@ -498,7 +452,7 @@
     "free": {
       "type": "registry",
       "version": "7.1.0",
-      "integrity": "sha256-JAumgEsGSzJCNLD8AaFvuX7CpqS5yruCngi6yI7+V5k=",
+      "integrity": "sha256-tUBInfUpRQEw4u94GWcYW7EYdmSdDHSRn88a+C0eltU=",
       "dependencies": [
         "catenable-lists",
         "control",
@@ -519,7 +473,7 @@
     "functions": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "functions",
       "dependencies": [
         "prelude"
@@ -528,7 +482,7 @@
     "functors": {
       "type": "registry",
       "version": "5.0.0",
-      "integrity": "sha256-zfPWWYisbD84MqwpJSZFlvM6v86McM68ob8p9s27ywU=",
+      "integrity": "sha256-W1o/4wcp6S3chodYL8uixlXK2mfr1L+SzM1R+whqUco=",
       "dependencies": [
         "bifunctors",
         "const",
@@ -548,7 +502,7 @@
     "gen": {
       "type": "registry",
       "version": "4.0.0",
-      "integrity": "sha256-f7yzAXWwr+xnaqEOcvyO3ezKdoes8+WXWdXIHDBCAPI=",
+      "integrity": "sha256-kyOateeOtQa07vfTMYeSuCKdelgKE1R65fwKkZ10wsY=",
       "dependencies": [
         "either",
         "foldable-traversable",
@@ -565,7 +519,7 @@
     "identity": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-4wY0XZbAksjY6UAg99WkuKyJlQlWAfTi2ssadH0wVMY=",
+      "integrity": "sha256-RY/iXPpxpqvKHYfJeFVNI1J06kohB9rbtWYuha8t0LE=",
       "dependencies": [
         "control",
         "invariant",
@@ -576,7 +530,7 @@
     "integers": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "integers",
       "dependencies": [
         "maybe",
@@ -587,7 +541,7 @@
     "invariant": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-RGWWyYrz0Hs1KjPDA+87Kia67ZFBhfJ5lMGOMCEFoLo=",
+      "integrity": "sha256-HyoT1I5qIHRq8RSZji6zZDvqnpVjLw748utrKwZtqsw=",
       "dependencies": [
         "control",
         "prelude"
@@ -596,7 +550,7 @@
     "lazy": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "lazy",
       "dependencies": [
         "control",
@@ -627,7 +581,7 @@
     "maybe": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-5cCIb0wPwbat2PRkQhUeZO0jcAmf8jCt2qE0wbC3v2Q=",
+      "integrity": "sha256-8X6XEgtZ5lqfkEuc1hWOofnL6mwhk8gSJTxwvbR/SbY=",
       "dependencies": [
         "control",
         "invariant",
@@ -638,7 +592,7 @@
     "minibench": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "minibench",
       "dependencies": [
         "console",
@@ -652,7 +606,7 @@
     "newtype": {
       "type": "registry",
       "version": "5.0.0",
-      "integrity": "sha256-gdrQu8oGe9eZE6L3wOI8ql/igOg+zEGB5ITh2g+uttw=",
+      "integrity": "sha256-dt6w0cty4OS+Pjt9fsh3iU6ottqSU83mdAZkaEEvo6c=",
       "dependencies": [
         "prelude",
         "safe-coerce"
@@ -661,7 +615,7 @@
     "nonempty": {
       "type": "registry",
       "version": "7.0.0",
-      "integrity": "sha256-54ablJZUHGvvlTJzi3oXyPCuvY6zsrWJuH/dMJ/MFLs=",
+      "integrity": "sha256-Ctkq8/+KiGqCE53Y/LvibA/coy7ev9HtRZU+GYS7yfQ=",
       "dependencies": [
         "control",
         "foldable-traversable",
@@ -674,7 +628,7 @@
     "numbers": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "numbers",
       "dependencies": [
         "functions",
@@ -685,16 +639,19 @@
     "ordered-collections": {
       "type": "registry",
       "version": "3.1.1",
-      "integrity": "sha256-boSYHmlz4aSbwsNN4VxiwCStc0t+y1F7BXmBS+1JNtI=",
+      "integrity": "sha256-gr9Eqg4/XcJylARhTyxb0w9yqzS3tgloqyg57Q6SHug=",
       "dependencies": [
         "arrays",
+        "control",
         "foldable-traversable",
+        "functions",
         "gen",
         "lists",
         "maybe",
+        "newtype",
         "partial",
         "prelude",
-        "st",
+        "safe-coerce",
         "tailrec",
         "tuples",
         "unfoldable"
@@ -703,7 +660,7 @@
     "orders": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-nBA0g3/ai0euH8q9pSbGqk53W2q6agm/dECZTHcoink=",
+      "integrity": "sha256-nSMxZK7wxyDULkjZqvMyB71mVo6b0AyLLHosDVbv1XM=",
       "dependencies": [
         "newtype",
         "prelude"
@@ -712,7 +669,7 @@
     "parallel": {
       "type": "registry",
       "version": "7.0.0",
-      "integrity": "sha256-gUC9i4Txnx9K9RcMLsjujbwZz6BB1bnE2MLvw4GIw5o=",
+      "integrity": "sha256-bAGpVhrFz2IyHkA4MR7+tE/19FZ7dzYBdYPgK5svkqw=",
       "dependencies": [
         "control",
         "effect",
@@ -730,21 +687,21 @@
     "partial": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "partial",
       "dependencies": []
     },
     "prelude": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "prelude",
       "dependencies": []
     },
     "profunctor": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-99NzxFgTr4CGlCSRYG1kShL+JhYbihhHtbOk1/0R5zI=",
+      "integrity": "sha256-f1L0opNYQcjRpbmjgkSA2AlbaiSEfsu60mW3j/hcs2U=",
       "dependencies": [
         "control",
         "distributive",
@@ -759,7 +716,7 @@
     "record": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "record",
       "dependencies": [
         "functions",
@@ -770,7 +727,7 @@
     "refs": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "refs",
       "dependencies": [
         "effect",
@@ -780,7 +737,7 @@
     "safe-coerce": {
       "type": "registry",
       "version": "2.0.0",
-      "integrity": "sha256-a1ibQkiUcbODbLE/WAq7Ttbbh9ex+x33VCQ7GngKudU=",
+      "integrity": "sha256-EJrxtKt5xC7TYjBZrSBO/J7Aw3DmtilYjt4olpAXWVc=",
       "dependencies": [
         "unsafe-coerce"
       ]
@@ -788,7 +745,7 @@
     "semirings": {
       "type": "registry",
       "version": "7.0.0",
-      "integrity": "sha256-2qGNMxVYns7RJxZd1uGtJbGTeVl/6Ozsz9OM5gRM61A=",
+      "integrity": "sha256-wjcUvWi+KK4pktI1PAJKjPFTBPeSeIZniTi30VlYtSs=",
       "dependencies": [
         "foldable-traversable",
         "lists",
@@ -799,7 +756,7 @@
     "st": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "st",
       "dependencies": [
         "effect",
@@ -812,7 +769,7 @@
     "strings": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "strings",
       "dependencies": [
         "arrays",
@@ -836,7 +793,7 @@
     "tailrec": {
       "type": "registry",
       "version": "6.1.0",
-      "integrity": "sha256-Xx19ECVDRrDWpz9D2GxQHHV89vd61dnXxQm0IcYQHGk=",
+      "integrity": "sha256-xrorCfP0xV1wubs27idQCHQqdvSUuqmmL/am7Ji1wVU=",
       "dependencies": [
         "bifunctors",
         "effect",
@@ -851,7 +808,7 @@
     "transformers": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-Pzw40HjthX77tdPAYzjx43LK3X5Bb7ZspYAp27wksFA=",
+      "integrity": "sha256-Nl3yXAIeeTzP6MyrkazkK7pbgeVqUm+ynLv7U5cpJYQ=",
       "dependencies": [
         "control",
         "distributive",
@@ -872,7 +829,7 @@
     "tuples": {
       "type": "registry",
       "version": "7.0.0",
-      "integrity": "sha256-1rXgTomes9105BjgXqIw0FL6Fz1lqqUTLWOumhWec1M=",
+      "integrity": "sha256-BKy7EfK8S1KeTCwyWqyW1wwcpSAQuh3IsczSVgS6fzY=",
       "dependencies": [
         "control",
         "invariant",
@@ -882,13 +839,13 @@
     "type-equality": {
       "type": "registry",
       "version": "4.0.1",
-      "integrity": "sha256-Hs9D6Y71zFi/b+qu5NSbuadUQXe5iv5iWx0226vOHUw=",
+      "integrity": "sha256-BBqYOSnAKmayRvR5mtZoCf4SlYs2ipatD/+5nQx73aw=",
       "dependencies": []
     },
     "unfoldable": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "unfoldable",
       "dependencies": [
         "foldable-traversable",
@@ -901,14 +858,14 @@
     "unsafe-coerce": {
       "type": "git",
       "url": "https://github.com/purescm/purescript-core.git",
-      "rev": "1982feebeb96103c9e8caaf6a646498445e61cb5",
+      "rev": "b5474536977275bda9b1771e06e5f697e0a846d9",
       "subdir": "unsafe-coerce",
       "dependencies": []
     },
     "validation": {
       "type": "registry",
       "version": "6.0.0",
-      "integrity": "sha256-kfFailaIW4spGxbRk4261z/RGT0Sb7Dx5f3qihy0MTw=",
+      "integrity": "sha256-wavSVs3zeQmO3iXJJlhyQuDOh6w3ngO3gwWqcwekG/U=",
       "dependencies": [
         "bifunctors",
         "control",
